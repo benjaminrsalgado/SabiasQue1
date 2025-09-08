@@ -5,9 +5,9 @@
 //  Created by Benjamin Rojo on 08/09/25.
 //
 
-#import "MusicaViewController.h"
+#import "PreguntaViewController.h"
 
-@interface MusicaViewController ()
+@interface PreguntaViewController ()
 
 // Conexiones con las etiquetas del storyboard
 @property (weak, nonatomic) IBOutlet UILabel *tituloLabel;
@@ -20,7 +20,7 @@
 
 @end
 
-@implementation MusicaViewController
+@implementation PreguntaViewController
 
 - (void)viewDidLoad {
     [super viewDidLoad];
