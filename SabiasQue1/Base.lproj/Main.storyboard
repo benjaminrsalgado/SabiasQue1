@@ -109,6 +109,9 @@
                                 <buttonConfiguration key="configuration" style="filled" title="Regresar al menu principal">
                                     <color key="baseBackgroundColor" red="0.92845708130000004" green="0.92845708130000004" blue="0.38318526739999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                 </buttonConfiguration>
+                                <connections>
+                                    <segue destination="BYZ-38-t0r" kind="presentation" identifier="segueRegresarMenu" modalPresentationStyle="fullScreen" id="TzN-2F-HJA"/>
+                                </connections>
                             </button>
                             <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="FwU-e4-74r">
                                 <rect key="frame" x="100" y="549" width="200" height="54"/>
